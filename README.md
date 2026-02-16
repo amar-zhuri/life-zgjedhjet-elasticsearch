@@ -67,7 +67,7 @@ GET /api/ZgjedhjetElasticSearch/sugjero-komuna?query=pri&top=5
 Response shembull:
 
 ```json
-["Prishtine", "Prizren"]
+["Prishtinë", "Prizren"]
 ```
 
 ### 4) GET statistika komunash me te sugjeruara (Redis)
@@ -81,7 +81,7 @@ Response shembull:
 ```json
 [
   {
-    "komuna": "Prishtine",
+    "komuna": "Prishtinë",
     "nrISugjerimeve": 12
   },
   {
