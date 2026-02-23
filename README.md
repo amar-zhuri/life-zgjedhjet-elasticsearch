@@ -1,4 +1,4 @@
-# Zgjedhjet API (Assignment 2)
+# Zgjedhjet API 
 
 Ky projekt implementon nje Web API ne ASP.NET Core me:
 - migrim te te dhenave nga SQL ne Elasticsearch,
